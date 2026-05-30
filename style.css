@@ -1,0 +1,306 @@
+/* =====================================================
+Dr. Hamid Fazal Professional Profile
+Version 2 - style.css
+===================================================== */
+
+/* ---------- Reset ---------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+line-height: 1.7;
+color: #2c3e50;
+background: #f8fafc;
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+width: 90%;
+max-width: 1100px;
+margin: auto;
+}
+
+.section {
+padding: 80px 0;
+}
+
+.alt-section {
+background: #ffffff;
+}
+
+/* ---------- Typography ---------- */
+
+h1,
+h2,
+h3 {
+color: #1f2937;
+line-height: 1.3;
+}
+
+h2 {
+font-size: 2rem;
+margin-bottom: 25px;
+position: relative;
+}
+
+h2::after {
+content: "";
+display: block;
+width: 70px;
+height: 4px;
+background: #2563eb;
+margin-top: 10px;
+border-radius: 5px;
+}
+
+p {
+margin-bottom: 18px;
+color: #4b5563;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+background: linear-gradient(
+135deg,
+#0f172a,
+#1e3a8a
+);
+color: white;
+text-align: center;
+padding: 120px 20px;
+}
+
+.hero h1 {
+color: white;
+font-size: 3rem;
+margin-bottom: 15px;
+}
+
+.hero-subtitle {
+font-size: 1.2rem;
+margin-bottom: 25px;
+color: rgba(255,255,255,0.9);
+}
+
+.hero-text {
+max-width: 800px;
+margin: 0 auto 35px;
+color: rgba(255,255,255,0.85);
+}
+
+.badge {
+display: inline-block;
+background: rgba(255,255,255,0.15);
+border: 1px solid rgba(255,255,255,0.25);
+padding: 10px 18px;
+border-radius: 999px;
+margin-bottom: 25px;
+font-size: 0.95rem;
+backdrop-filter: blur(6px);
+}
+
+/* ---------- Buttons ---------- */
+
+.hero-buttons {
+display: flex;
+justify-content: center;
+gap: 15px;
+flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+text-decoration: none;
+padding: 12px 24px;
+border-radius: 8px;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.btn-primary {
+background: white;
+color: #1e3a8a;
+}
+
+.btn-primary:hover {
+transform: translateY(-2px);
+}
+
+.btn-secondary {
+border: 1px solid white;
+color: white;
+}
+
+.btn-secondary:hover {
+background: rgba(255,255,255,0.12);
+}
+
+/* ---------- Cards ---------- */
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+margin-top: 30px;
+}
+
+.card {
+background: white;
+padding: 28px;
+border-radius: 14px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+transition: all 0.3s ease;
+}
+
+.card:hover {
+transform: translateY(-6px);
+}
+
+.card h3 {
+margin-bottom: 12px;
+color: #1e3a8a;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+margin-top: 35px;
+}
+
+.timeline-item {
+position: relative;
+padding-left: 30px;
+margin-bottom: 35px;
+border-left: 3px solid #2563eb;
+}
+
+.timeline-item::before {
+content: "";
+position: absolute;
+left: -8px;
+top: 4px;
+width: 14px;
+height: 14px;
+border-radius: 50%;
+background: #2563eb;
+}
+
+.timeline-item h3 {
+margin-bottom: 10px;
+}
+
+/* ---------- Resources ---------- */
+
+.resource-link {
+margin-top: 30px;
+}
+
+.resource-link a {
+display: inline-block;
+text-decoration: none;
+background: #2563eb;
+color: white;
+padding: 14px 22px;
+border-radius: 8px;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.resource-link a:hover {
+background: #1d4ed8;
+}
+
+/* ---------- Interests ---------- */
+
+.interest-grid {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 25px;
+}
+
+.interest-grid span {
+background: #e0e7ff;
+color: #1e3a8a;
+padding: 10px 16px;
+border-radius: 999px;
+font-size: 0.95rem;
+font-weight: 500;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+background: #0f172a;
+color: white;
+text-align: center;
+padding: 50px 20px;
+}
+
+footer h3 {
+color: white;
+margin-bottom: 10px;
+}
+
+footer p {
+color: rgba(255,255,255,0.8);
+margin-bottom: 10px;
+}
+
+/* ---------- Animation ---------- */
+
+.card,
+.timeline-item,
+.section {
+animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+from {
+opacity: 0;
+transform: translateY(15px);
+}
+
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 768px) {
+
+.hero {
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 2.2rem;
+}
+
+.hero-subtitle {
+    font-size: 1rem;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+}
